@@ -2,10 +2,10 @@
 
 ## Cover Page
 **Project Title:** Heart Disease Prediction  
-**Author:** Your Name  
+**Author:** Priyanshita Singh  
 **Course:** Python Programming / Machine Learning
-**Institution:** VITyarthi / Your College  
-**Date:** YYYY-MM-DD
+**Institution:** VITyarthi / VIT Bhopal University  
+**Date:** 25/11/2025
 
 ---
 
