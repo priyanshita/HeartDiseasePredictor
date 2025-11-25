@@ -1,0 +1,6 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+joblib
+fpdf==1.7.2
